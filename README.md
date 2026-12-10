@@ -1,82 +1,33 @@
-# HTML
+# Project Milestone Manager
 
-A modern HTML project utilizing Tailwind CSS for building responsive web applications with minimal setup.
+A browser-based project timeline dashboard. It has screens for capabilities, milestones, plan creation, Gantt charts, and plan history.
 
-## 🚀 Features
+## Preview locally
 
-- **HTML5** - Modern HTML structure with best practices
-- **Tailwind CSS** - Utility-first CSS framework for rapid UI development
-- **Custom Components** - Pre-built component classes for buttons and containers
-- **NPM Scripts** - Easy-to-use commands for development and building
-- **Responsive Design** - Mobile-first approach for all screen sizes
+With Python 3 installed, run this from the repository root:
 
-## 📋 Prerequisites
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-- Node.js (v12.x or higher)
-- npm or yarn
+Open [the dashboard](http://127.0.0.1:8000/pages/dashboard.html). The repository includes the compiled stylesheet, so you can preview the existing pages before installing the CSS tools.
 
-## 🛠️ Installation
+## Edit and rebuild the styles
 
-1. Install dependencies:
+Use a current Node.js LTS release for the npm scripts.
+
 ```bash
 npm install
-# or
-yarn install
-```
-
-2. Start the development server:
-```bash
-npm run dev
-# or
-yarn dev
-```
-
-## 📁 Project Structure
-
-```
-html_app/
-├── css/
-│   ├── tailwind.css   # Tailwind source file with custom utilities
-│   └── main.css       # Compiled CSS (generated)
-├── pages/             # HTML pages
-├── index.html         # Main entry point
-├── package.json       # Project dependencies and scripts
-└── tailwind.config.js # Tailwind CSS configuration
-```
-
-## 🎨 Styling
-
-This project uses Tailwind CSS for styling. Custom utility classes include:
-
-
-## 🧩 Customization
-
-To customize the Tailwind configuration, edit the `tailwind.config.js` file:
-
-
-## 📦 Build for Production
-
-Build the CSS for production:
-
-```bash
 npm run build:css
-# or
-yarn build:css
 ```
 
-## 📱 Responsive Design
+Use `npm run dev` to watch the Tailwind source and rebuild `css/main.css`. Keep the Python server running in a separate terminal to preview your changes.
 
-The app is built with responsive design using Tailwind CSS breakpoints:
+## Project layout
 
-- `sm`: 640px and up
-- `md`: 768px and up
-- `lg`: 1024px and up
-- `xl`: 1280px and up
-- `2xl`: 1536px and up
+- `index.html` redirects to `pages/dashboard.html`.
+- `pages/` contains the dashboard, milestone, and planning screens.
+- `css/tailwind.css` is the Tailwind source. `css/main.css` is the compiled stylesheet.
+- `tailwind.config.js` defines the Tailwind configuration.
 
-## 🙏 Acknowledgments
-
-- Built with [Rocket.new](https://rocket.new)
-- Powered by HTML and Tailwind CSS
-
-Built with ❤️ on Rocket.new
+Built with [Rocket.new](https://rocket.new), HTML, and Tailwind CSS. The package metadata declares MIT.
